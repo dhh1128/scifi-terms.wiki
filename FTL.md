@@ -1,0 +1,3 @@
+## Definition
+
+Faster than light.
