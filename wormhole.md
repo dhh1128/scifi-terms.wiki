@@ -6,4 +6,4 @@ A speculative structure linking disparate points in spacetime, based on a specia
 [Einstein-Rosen bridge](einstein-rosen-bridge)
 
 ## Tags
-#hardscience
+#hardscience #startrek #starwars
