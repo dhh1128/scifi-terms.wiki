@@ -1,7 +1,4 @@
-## Definition
-See [wormhole](wormhole#definition)
-
-## Synonyms
+## Synonym
 [wormhole](wormhole)
 
 ## Tags
