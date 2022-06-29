@@ -1,4 +1,4 @@
-## Synonym
+## See
 [wormhole](wormhole)
 
 ## Tags
